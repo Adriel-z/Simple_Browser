@@ -1,0 +1,2 @@
+dist/SimpleFirefox filter=lfs diff=lfs merge=lfs -text
+build/SimpleFirefox/*.pkg filter=lfs diff=lfs merge=lfs -text
